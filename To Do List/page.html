@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Welcome to To Do List Application</h2>
+    <!-- Navigation -->
+    <nav>
+      <a data-page="incomplete" class="active">List</a>
+      <a data-page="completed">Completed</a>
+      <a data-page="add">Add</a>
+      <a data-page="delete">Delete</a>
+    </nav>
+
+    <!-- Pages -->
+    <section id="incomplete" class="page active">
+      <h3>Incomplete Tasks</h3>
+      <ul id="incompleteList"></ul>
+    </section>
+
+    <section id="completed" class="page">
+      <h3>Completed Tasks</h3>
+      <ul id="completedList"></ul>
+    </section>
+
+    <section id="add" class="page">
+      <h3>Add a Task</h3>
+      <input type="text" id="taskInput" placeholder="Enter a new task">
+      <button id="addBtn">Add</button>
+    </section>
+
+    <section id="delete" class="page">
+      <h3>Delete All Tasks</h3>
+      <button id="deleteAllBtn">Delete All</button>
+    </section>
+
+  </div>
+
+  <script src="work.js"></script>
+</body>
+</html>
